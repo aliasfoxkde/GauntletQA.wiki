@@ -14,7 +14,7 @@ uv run ruff format --check .
 uv run ruff check .
 uv run mypy scripts tests
 uv run coverage run -m unittest discover -s tests -v
-uv run coverage report --fail-under=70
+uv run coverage report --fail-under=99
 uv run behave
 uv run python scripts/run_benchmarks.py --list
 ```
@@ -28,4 +28,4 @@ For documentation, check links, commands, claims and integration status against 
 - Never claim checks, scans, accessibility conformance or external support that were not observed.
 - Keep changes reviewable, tests deterministic, and reports clear about limitations.
 
-See [CONTRIBUTING.md](https://github.com/aliasfoxkde/GauntletQA/blob/main/CONTRIBUTING.md) for repository-specific details.
+See [CONTRIBUTING.md](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/.github/CONTRIBUTING.md) for repository-specific details.
