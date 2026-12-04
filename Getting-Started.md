@@ -2,7 +2,7 @@
 
 ## Level 1: install
 
-The skill is portable. Copy or install `skills/qa/` into the skill directory recognized by your agent. See the repository's [install guide](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/docs/INSTALL.md) for supported layouts. The skill itself has no runtime dependency.
+The skill is portable. Copy or install `skills/qa/` into the skill directory recognized by your agent. See the repository's [install guide](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/docs/INSTALL.md) for supported layouts. The skill itself has no runtime dependency.
 
 ## Level 2: invoke
 

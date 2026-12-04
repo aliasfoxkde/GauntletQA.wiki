@@ -12,6 +12,6 @@ AStack targets WCAG 2.2 AAA for web applications. WCAG defines success criteria 
 6. Record each finding with page/component, criterion, reproduction, severity, owner, and retest evidence.
 7. Report criteria not applicable, blocked, or not manually reviewed; avoid claiming conformance beyond the evidence.
 
-Treat accessibility as a user-facing acceptance dimension, not a late score optimization. See the [W3C WCAG 2.2 standard](https://www.w3.org/TR/WCAG22/) and the project [accessibility reference](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/skills/qa/references/web-accessibility.md).
+Treat accessibility as a user-facing acceptance dimension, not a late score optimization. See the [W3C WCAG 2.2 standard](https://www.w3.org/TR/WCAG22/) and the project [accessibility reference](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/skills/qa/references/web-accessibility.md).
 
-The current landing-page checks and manual-review boundaries are recorded in the [2026-12-02 audit](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/docs/audits/ACCESSIBILITY_AUDIT_2026-12-02.md).
+The current landing-page checks and manual-review boundaries are recorded in the [2026-12-02 audit](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/docs/audits/ACCESSIBILITY_AUDIT_2026-12-02.md).

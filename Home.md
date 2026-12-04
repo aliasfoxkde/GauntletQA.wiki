@@ -35,4 +35,4 @@ AStack does not turn a linter, accessibility score, model route, or benchmark nu
 
 ## Project status
 
-This is an open-source project in active development. Check the [integration status register](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/docs/INTEGRATIONS.md) before relying on any service adapter. Unknown means unverified.
+This is an open-source project in active development. Check the [integration status register](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/docs/INTEGRATIONS.md) before relying on any service adapter. Unknown means unverified.

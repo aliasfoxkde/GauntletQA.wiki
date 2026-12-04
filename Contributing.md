@@ -28,4 +28,4 @@ For documentation, check links, commands, claims and integration status against 
 - Never claim checks, scans, accessibility conformance or external support that were not observed.
 - Keep changes reviewable, tests deterministic, and reports clear about limitations.
 
-See [CONTRIBUTING.md](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/.github/CONTRIBUTING.md) for repository-specific details.
+See [CONTRIBUTING.md](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/.github/CONTRIBUTING.md) for repository-specific details.

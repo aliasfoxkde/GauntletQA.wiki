@@ -1,10 +1,10 @@
 # Repository and Security
 
-AStack uses protected branches, pull requests, automated quality gates and CodeQL. The checked-in `config/Safeguards.json` records the repository's branch-protection intent; current host settings and documented exceptions are in [`docs/REPOSITORY_SETUP.md`](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/docs/REPOSITORY_SETUP.md).
+AStack uses protected branches, pull requests, automated quality gates and CodeQL. The checked-in `config/Safeguards.json` records the repository's branch-protection intent; current host settings and documented exceptions are in [`docs/REPOSITORY_SETUP.md`](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/docs/REPOSITORY_SETUP.md).
 
 ## Report a vulnerability
 
-Do not publish sensitive exploit details in a public issue. Follow the private reporting instructions in [SECURITY.md](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/.github/SECURITY.md). Include affected commit/version, impact, reproduction, and a safe mitigation if known.
+Do not publish sensitive exploit details in a public issue. Follow the private reporting instructions in [SECURITY.md](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/.github/SECURITY.md). Include affected commit/version, impact, reproduction, and a safe mitigation if known.
 
 ## Supply chain and adapter trust
 

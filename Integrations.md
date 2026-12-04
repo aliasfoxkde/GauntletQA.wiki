@@ -18,11 +18,11 @@ Third-party skill content is loadable only after recording an immutable commit S
 | Google Modern Web Guidance | Topic-specific web guidance | Unverified | Pinned revision, retrieval test, update policy |
 | Awesome Design Skills | Task-specific design profile | Unverified | Pinned revision, provenance review, selected-load test |
 
-“Unverified” means a contract or example exists without both a positive live-path run and a relevant failure-path run. Check the [repository status register](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/docs/INTEGRATIONS.md) for current evidence.
+“Unverified” means a contract or example exists without both a positive live-path run and a relevant failure-path run. Check the [repository status register](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/docs/INTEGRATIONS.md) for current evidence.
 
 ## Amortyx, OpenCodifier and routers
 
-Amortyx can be configured as a service adapter by the consuming operator; no native plugin is implied. Minimize task context and keep credentials in service configuration. OpenCodifier may classify among explicitly enabled IDs and abstain when confidence/evidence is weak. The adapter resolver and registry live in [`scripts/resolve_adapter.py`](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/scripts/resolve_adapter.py) and [`integrations/registry.toml`](https://github.com/aliasfoxkde/AStack/blob/0b4bc2a92294f30ff8c1a0980266bbf812b112be/integrations/registry.toml).
+Amortyx can be configured as a service adapter by the consuming operator; no native plugin is implied. Minimize task context and keep credentials in service configuration. OpenCodifier may classify among explicitly enabled IDs and abstain when confidence/evidence is weak. The adapter resolver and registry live in [`scripts/resolve_adapter.py`](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/scripts/resolve_adapter.py) and [`integrations/registry.toml`](https://github.com/aliasfoxkde/AStack/blob/3172e3f5d6a91047d8537f23ac24ab1b4263ddb5/integrations/registry.toml).
 
 ## GitForge and Aegis
 
